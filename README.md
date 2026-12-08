@@ -19,4 +19,3 @@ What it does:
     Edit order.json between quotes. It's reloaded each time, so you don't
     need to restart. Set delivery_type to "" for a materials-only quote
     with no delivery fee.
-"""
