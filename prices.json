@@ -1,0 +1,35 @@
+{
+  "tax_gst": 5,
+  "tax_pst": 6, 
+  "coverage": {
+    "shingle_sqft": 33,
+    "capping_ft": 29,
+    "starter_ft": 109,
+    "bigfoot_sqft": 1000,
+    "ice_and_water_ft": 65
+  },
+  "delivery_minimum": 10000,
+  "delivery": {
+    "rooftop": { "price": 200,   "per_bundle": true  },
+    "meet"   : { "price": 100,   "per_bundle": true },
+    "ground" : { "price": 10000, "per_bundle": false }
+  },
+
+  "items": {
+    "dynasty"      : { "name": "IKO Dynasty shingle(s)",      "price": 6000, "bundle": true  },
+    "cambridge"    : { "name": "IKO Cambridge shingle(s)",    "price": 5000, "bundle": true  },
+    "capping"      : { "name": "Hip & Ridge",                 "price": 8000, "bundle": true  },
+    "starter"      : { "name": "Starter strip",               "price": 8000, "bundle": true  },
+    "ice_and_water": { "name": "Ice and water shield",        "price": 7000 },
+    "bigfoot"      : { "name": "Bigfoot underlayment",        "price": 7000 },
+    "coil_nails"   : { "name": "Coil nails (box)",            "price": 4500 },
+    "step_flash"   : { "name": "Step flashing",               "price": 200  },
+    "peak_flash"   : { "name": "Peak flashing",               "price": 2000 },
+    "wall_flash"   : { "name": "Wall flashing",               "price": 1500 },
+    "roof_vent"    : { "name": "Roof vent",                   "price": 1500 },
+    "whirlybird"   : { "name": "Whirlybird vent",             "price": 15000},
+    "valley_flash" : { "name": "Valley flashing",             "price": 4500 },
+    "roof_anchor"  : { "name": "Roof anchor",                 "price": 2000 },
+    "neoprene"     : { "name": "Neoprene",                    "price": 1500 }
+  }
+}

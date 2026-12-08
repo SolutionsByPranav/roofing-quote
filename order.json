@@ -1,0 +1,26 @@
+{
+  "roof_size": {
+    "area_sqft": 0,
+    "peak_ft": 0,
+    "edge_ft": 0
+  },
+  "quote_from_list": {
+    "bundles": 0,
+    "capping": 0,
+    "starter": 0,
+    "ice_and_water": 0,
+    "bigfoot": 0
+  },
+  "accessories": {
+    "coil_nails": 0,
+    "step_flash": 0,
+    "peak_flash": 0,
+    "wall_flash": 0,
+    "roof_vent": 0,
+    "whirlybird": 0,
+    "valley_flash": 0,
+    "roof_anchor": 0,
+    "neoprene": 0
+  },
+  "delivery_type": ""
+}
